@@ -22,7 +22,7 @@ Trees will only spawn in certain vanilla biomes, they are not automatically adde
 * Grapefruit
 * Banana
 * Fig
-* Cinnamon
+* Cinnamon (Harvest the bark by right clicking on the tree)
 ## Plains, Sunflower Plains
 * Apple
 * Orange
