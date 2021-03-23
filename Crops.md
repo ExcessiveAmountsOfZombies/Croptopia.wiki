@@ -49,6 +49,7 @@ Crops will drop seeds in certain categories of biome, the minecraft wiki doesn't
 * Rice
 * Turnip
 * Basil
+* Vanilla
 ## Savanna
 * Hops
 * Kiwi
