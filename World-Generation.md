@@ -35,6 +35,6 @@ Trees will only spawn in certain vanilla biomes, they are not automatically adde
 * Walnut
 
 # Other
-For other world generation, currently that is only salt
+For other world generation, currently that is only salt.
 ## Salt
-Salt spawns occasionally in river biomes
+Salt spawns occasionally in river biomes.
