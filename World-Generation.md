@@ -1,3 +1,4 @@
+# Trees
 Trees will only spawn in certain vanilla biomes, they are not automatically added to modded biomes so they will only spawn in vanilla ones.
 
 ## Forest, Forest Hills, Flower Forest
