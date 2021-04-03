@@ -33,3 +33,8 @@ Trees will only spawn in certain vanilla biomes, they are not automatically adde
 * Cashew
 * Pecan
 * Walnut
+
+# Other
+For other world generation, currently that is only salt
+## Salt
+Salt spawns occasionally in river biomes
