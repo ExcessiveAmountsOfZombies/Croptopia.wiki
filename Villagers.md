@@ -10,4 +10,4 @@ was added to the mod. If you are playing in a more vanilla style modpack this me
 Villager harvest was implemented in 1.3.2
 
 ### Forge
-Villager harvesting is currently not implemented in forge.
+Villager harvest was implemented in 1.4.0
