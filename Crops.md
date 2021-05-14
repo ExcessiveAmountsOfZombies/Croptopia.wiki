@@ -21,6 +21,7 @@ Crops will drop seeds in certain categories of biome, the minecraft wiki doesn't
 * Oat
 * Barley
 * Soybean
+* Pepper
 ## Forest
 * Black Beans
 * Blackberry
@@ -36,6 +37,7 @@ Crops will drop seeds in certain categories of biome, the minecraft wiki doesn't
 * Strawberry
 * Tomatillo
 * Tomato
+* Tea
 ## Jungle
 * Coffee
 * Eggplant
