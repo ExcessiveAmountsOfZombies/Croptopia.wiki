@@ -1,1 +1,0 @@
-Check the sidebar for information about where crops and trees spawn.
