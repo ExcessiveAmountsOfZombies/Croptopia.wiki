@@ -13,7 +13,7 @@ Trees will only spawn in certain vanilla biomes, they are not automatically adde
 * Persimmon
 * Orange
 * Nectarine
-## Jungle, Jungle Edge, Jungle Hills, Jungle M, Jungle Edge M
+## Jungle, Sparse Jungle
 * Date
 * Dragon Fruit
 * Mango
