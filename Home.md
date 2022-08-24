@@ -1,8 +1,9 @@
-Welcome to the Croptopia wiki!
+This wiki has moved
+
+https://excessiveamountsofzombies.github.io/croptopia/
 
 ### Crop Information
-(1.16, 1.17) [Biome Categories](https://github.com/ExcessiveAmountsOfZombies/Croptopia/wiki/Crops-(OLD-Below-1.18))<br/>
-(1.18+) [Biome Tags](https://github.com/ExcessiveAmountsOfZombies/Croptopia/wiki/Crops-1.18-)
-
+(1.16, 1.17) [Biome Categories](https://excessiveamountsofzombies.github.io/croptopia/config/crop_categories/)<br/>
+(1.18+) [Biome Tags](https://excessiveamountsofzombies.github.io/croptopia/config/crop_tags/)
 
 Discord for all my mods https://discord.gg/GZjtAn3F6W
