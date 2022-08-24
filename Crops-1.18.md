@@ -1,0 +1,1 @@
+The information has moved, check it out [here](https://excessiveamountsofzombies.github.io/croptopia/config/crop_tags/)
